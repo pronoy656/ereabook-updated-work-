@@ -1,36 +1,103 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
 
-## Getting Started
+# 🎓 Fixpair
 
-First, run the development server:
+**Find and book consultants, join real-time audio/video calls with live transcription, and pay per minute.**
+
+[![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js)](https://nextjs.org)
+[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)](https://react.dev)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript)](https://www.typescriptlang.org)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss)](https://tailwindcss.com)
+[![Socket.IO](https://img.shields.io/badge/Socket.IO-realtime-010101?logo=socket.io)](https://socket.io)
+[![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-black?logo=vercel)](https://ereabook-updated-work.vercel.app)
+
+### 🌐 [Live Demo](https://ereabook-updated-work.vercel.app)
+
+![Fixpair hero](https://image.thum.io/get/width/1200/https://ereabook-updated-work.vercel.app/)
+
+</div>
+
+---
+
+## ✨ Features
+
+- 👥 **Three roles, one platform** — dedicated experiences for Customers, Consultants, and Admins
+- 🔍 **Expert discovery & booking** — browse consultant profiles and book consultations with per-minute pricing
+- 📞 **Real-time audio/video calls** — live consultations powered by the Agora RTC SDK
+- 📝 **Live transcription & reports** — calls are transcribed live; consultants deliver summarized reports after each session
+- 📊 **Consultant workspace** — requests, availability, earnings tracking, and report management
+- 🛡️ **Admin dashboard** — users, payments, reports, live session monitoring, support tickets, and platform charts
+- 🔐 **Full authentication** — sign in, email verification, password reset, JWT sessions
+- 🔔 **Push notifications** — Firebase Cloud Messaging for booking and session updates
+- 🌍 **Multilingual UI** — locale-based routing with next-intl
+- ⚡ **Real-time updates** — Socket.IO keeps bookings, calls, and notifications in sync
+
+## 🧰 Tech Stack
+
+| Layer | Technology |
+|---|---|
+| Framework | Next.js 16 (App Router, Turbopack), React 19, TypeScript |
+| Styling | Tailwind CSS v4, shadcn/ui, Radix UI |
+| Real-time | Socket.IO, Agora RTC SDK |
+| API & Auth | Axios (REST), JWT, Firebase (auth & push notifications) |
+| i18n | next-intl |
+| Charts | Recharts |
+| Testing | Playwright (E2E) |
+| Deployment | Vercel, GitHub Actions CI/CD |
+
+## 🚀 Getting Started
 
 ```bash
+# clone the repository
+git clone https://github.com/pronoy656/ereabook-updated-work-.git
+cd ereabook-updated-work-
+
+# install dependencies
+npm install
+
+# configure environment variables
+cp .env.example .env.local
+
+# run the development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Required environment variables (see `.env.example`):
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `NEXT_PUBLIC_API_URL` — backend API base URL
+- `NEXT_PUBLIC_AGORA_APP_ID` — Agora app ID for audio/video calls
+- `NEXT_PUBLIC_FIREBASE_*` — Firebase keys for auth and push notifications
 
-## Learn More
+| Script | Description |
+|---|---|
+| `npm run dev` | Start the development server |
+| `npm run build` | Production build |
+| `npm run start` | Serve the production build |
+| `npm run test:e2e` | Run Playwright E2E tests |
 
-To learn more about Next.js, take a look at the following resources:
+## 📁 Project Structure
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```
+src/
+├── app/
+│   ├── experts/             # expert discovery & profiles
+│   ├── call/                # live audio/video call page
+│   └── [locale]/
+│       ├── (auth)/          # sign in, verify, password reset
+│       ├── (consultant)/    # consultant workspace
+│       └── (admin)/         # admin dashboard
+├── components/              # reusable UI components
+├── context/                 # React context providers
+├── hooks/                   # custom hooks
+├── i18n/                    # next-intl setup
+├── lib/                     # API clients & utilities
+├── types/                   # TypeScript types
+└── middleware.ts            # route protection
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 👨‍💻 Author
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Pronoy Pal** — Frontend Developer
+GitHub: [@pronoy656](https://github.com/pronoy656)
