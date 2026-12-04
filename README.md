@@ -13,7 +13,7 @@
 
 ### 🌐 [Live Demo](https://ereabook-updated-work.vercel.app)
 
-![Fixpair hero](https://image.thum.io/get/width/1200/https://ereabook-updated-work.vercel.app/)
+![Fixpair cover](docs/file_00000000387882089d4053334978a694.png)
 
 </div>
 
